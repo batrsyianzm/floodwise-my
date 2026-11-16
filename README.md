@@ -37,7 +37,7 @@ Existing work shows that RAG can reduce hallucination in disaster settings, but 
 
 - **O1:** To design a document-grounded assistant for Malaysian flood preparedness information based on official documents.
 - **O2:** To develop the assistant using retrieval-augmented generation, citation checking, and guardrails that make it abstain when evidence is insufficient.
-- **O3:** To evaluate the assistant using 30 to 50 benchmark questions, measuring retrieval relevance, information accuracy, citation correctness, unsupported-claim rate, and response latency.
+- **O3:** To evaluate the assistant measuring retrieval relevance, information accuracy, citation correctness, unsupported-claim rate, and response latency.
 
 ## Target Users
 
