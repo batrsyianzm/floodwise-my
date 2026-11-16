@@ -47,10 +47,9 @@ Households in flood-prone areas of Malaysia, community leaders, and relief centr
 
 - **Source 1:** ReliefWeb, Malaysia Floods Nov 2025 <https://reliefweb.int/disaster/FL-2025-000211-MYS>
 - **Source 2:** ReliefWeb, Malaysia Floods Nov 2024 <https://reliefweb.int/disaster/fl-2024-000218-mys>
-- **Source 3:** Public InfoBanjir (JPS) <https://publicinfobanjir.water.gov.my> *(to be finalised during Week 2 source audit)*
-- **Source 4:** MetMalaysia warnings <https://www.met.gov.my> *(to be finalised during Week 2 source audit)*
+- **Source 3:** Public InfoBanjir (JPS) <https://publicinfobanjir.water.gov.my> 
+- **Source 4:** MetMalaysia warnings <https://www.met.gov.my> 
 
-*Note:* Only source URLs, metadata, and dates checked are stored in this repository. Official documents are not redistributed.
 
 ## Comparison with EduAdvisor
 
@@ -58,7 +57,6 @@ Households in flood-prone areas of Malaysia, community leaders, and relief centr
 
 *Different:* EduAdvisor supports an education setting, where a wrong answer has a lower cost. FloodWise MY supports a safety-critical setting, so it needs stricter citations and abstention rules. It also depends on fast-changing data, so every answer must show the data date, and it must work in both English and Bahasa Malaysia.
 
-*(Adjust this section to match the actual EduAdvisor example from the course.)*
 
 ## Responsible AI Risks
 
