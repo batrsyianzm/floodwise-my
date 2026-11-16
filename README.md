@@ -41,8 +41,7 @@ Existing work shows that RAG can reduce hallucination in disaster settings, but 
 
 ## Target Users
 
-Households in flood-prone areas of Malaysia, community leaders, and relief centre volunteers. Elderly users and caregivers of young children are a priority group.
-
+Households in flood-prone areas of Malaysia, community leaders, and relief centre volunteers. 
 ## Data Sources
 
 - **Source 1:** ReliefWeb, Malaysia Floods Nov 2025 <https://reliefweb.int/disaster/FL-2025-000211-MYS>
