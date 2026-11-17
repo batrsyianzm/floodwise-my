@@ -1,6 +1,6 @@
 {
   "pipeline_version": "week3-v1",
-  "generated_at_utc": "2026-11-12T13:21:34.561959+00:00",
+  "generated_at_utc": "2026-11-17T06:27:31.924808+00:00",
   "data_type": "documents",
   "configuration": {
     "chunk_size": 500,
@@ -9,8 +9,8 @@
   "processing_method": "paragraph-aware text chunks of 500 characters",
   "sources": [
     {
-      "path": "/content/week3_project/data/raw/week3_data_inventory.pdf",
-      "sha256": "9603c1451bfc875fc012ff58b8ccddb8c1f593bc25522e57f9ef2652368a9466"
+      "path": "/content/week3_project/data/raw/flood_impact_2024.pdf",
+      "sha256": "97ce9b9416f77ba1bd95275c6e3009b0f5f6f39d8cfef50e96e885a854087071"
     }
   ],
   "outputs": [
@@ -18,22 +18,22 @@
   ],
   "source_output_mapping": [
     {
-      "source": "/content/week3_project/data/raw/week3_data_inventory.pdf",
+      "source": "/content/week3_project/data/raw/flood_impact_2024.pdf",
       "output": "/content/week3_project/data/pipeline_v1/documents/prepared_text.jsonl"
     }
   ],
   "inspection": {
-    "source": "week3_data_inventory.pdf",
-    "characters": 6877,
-    "pages": 6
+    "source": "flood_impact_2024.pdf",
+    "characters": 1276932,
+    "pages": 874
   },
   "validation": {
     "output_count": 1,
     "output_sha256": [
-      "3f59e693c2d3b5cb3e42cd0c07b63979fc37631974258de8546a55057fc31a68"
+      "5c6f0f8fc91db938a8d6876893ed4fdd955ffd544d538d07224541a42a97649e"
     ],
     "output_bytes": [
-      8887
+      1509083
     ]
   },
   "source_version": "Not verified",

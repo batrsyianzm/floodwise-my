@@ -1,13 +1,13 @@
 {
   "pipeline_version": "week3-v1",
-  "generated_at_utc": "2026-11-12T13:21:29.801748+00:00",
+  "generated_at_utc": "2026-11-17T06:23:27.664809+00:00",
   "records": [
     {
       "source_id": "S01",
-      "source_filename": "week3_data_inventory.pdf",
-      "source_sha256": "9603c1451bfc875fc012ff58b8ccddb8c1f593bc25522e57f9ef2652368a9466",
+      "source_filename": "flood_impact_2024.pdf",
+      "source_sha256": "97ce9b9416f77ba1bd95275c6e3009b0f5f6f39d8cfef50e96e885a854087071",
       "prepared_output": "data/processed/prepared_text.jsonl",
-      "prepared_sha256": "c88b5b47d2a3c3e8ea6db6dadd61257c792633ac42debb9c1223628dcb2a41e7",
+      "prepared_sha256": "8de221ff97cc1698c283c93690235ea6c47250e75e7847eb437a79fb69a0a2bd",
       "processing_note": "paragraph-aware-char-500",
       "source_version": "Not verified",
       "access_rights": "Not verified",
