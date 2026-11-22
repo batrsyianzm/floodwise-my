@@ -70,7 +70,7 @@ The plan follows the SAIA 3113 AI Engineering course schedule (Weeks 1 to 15). S
 
 | Stage | Work | Deliverable / Status |
 | ----- | ---- | ------------------- |
-| Week 1 | Define project problem, scope and system map | README and initial project framing; in progress as recorded in README |
+| Week 1 | Define project problem, scope and system map | README and initial project framing |
 | Week 2 | Specify requirements and identify sources | Requirements specification and source inventory completed |
 | Week 3 | Extract, clean and chunk selected PDF | Pipeline notebook, prepared JSONL files and manifests |
 | Week 4 | Audit data quality and bias | Data quality report completed; public-facing quality gate is **HOLD** |
