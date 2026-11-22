@@ -68,6 +68,9 @@ Households in flood-prone areas of Malaysia, community leaders, and relief centr
 
 The plan follows the SAIA 3113 AI Engineering course schedule (Weeks 1 to 15). Status is updated each week as deliverables are committed.
 
-| Week | Course Topic | FloodWise MY Focus | Planned Deliverable | Status |
-| ---- | ------------ | ------------------ | ------------------- | ------ |
-| W1 | T1: AI Engineering Landscape | System map and project scope | README and docs (project scope, system map) | In progress |
+| Stage | Work | Deliverable / Status |
+| ----- | ---- | ------------------- |
+| Week 1 | Define project problem, scope and system map | README and initial project framing; in progress as recorded in README |
+| Week 2 | Specify requirements and identify sources | Requirements specification and source inventory completed |
+| Week 3 | Extract, clean and chunk selected PDF | Pipeline notebook, prepared JSONL files and manifests |
+| Week 4 | Audit data quality and bias | Data quality report completed; public-facing quality gate is **HOLD** |
