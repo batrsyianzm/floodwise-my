@@ -1,0 +1,5 @@
+{
+  "schema": "floodwise-schema-v1",
+  "input_guardrail": "in-guard-v1",
+  "output_guardrail": "out-guard-v1"
+}

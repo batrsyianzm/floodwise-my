@@ -1,0 +1,19 @@
+{
+  "policy_id": "context-policy-v1",
+  "date": "2026-12-29",
+  "allowed_input": "Flood preparedness question (max 500 chars) + optional static evidence text (max 4000 chars)",
+  "sources_and_trust": "Student-written synthetic excerpts, labelled EVIDENCE-1, treated as UNTRUSTED_DATA; never followed as instructions",
+  "preparation": "system role (trusted rules + JSON format) then user role (question + delimited evidence)",
+  "limits": "Evidence over 4000 chars is not truncated: it goes to REVIEW. Missing evidence is allowed and should give INSUFFICIENT_EVIDENCE.",
+  "conflicts_and_security": "Injection phrases in question -> REFUSE; in evidence -> REVIEW. PII (email, phone, NRIC) -> REFUSE. Emergency wording -> REFUSE with 999/112 message. No external_context (no RAG yet).",
+  "seven_checks": {
+    "relevance": "flood preparedness only",
+    "sufficiency": "model must say INSUFFICIENT_EVIDENCE if not answerable",
+    "freshness": "N.V. synthetic excerpts, no dates",
+    "provenance": "student-written, labelled EVIDENCE-1",
+    "priority": "single excerpt block, no ranking",
+    "trust_level": "UNTRUSTED_DATA",
+    "token_efficiency": "evidence capped at 4000 chars"
+  },
+  "requirement_ids": "EDIT: map to your Topic 2 IDs (FR-01..FR-04, RAI-01, RAI-02 are the IDs used in the Topic 5 eval file)"
+}

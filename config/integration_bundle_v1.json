@@ -1,0 +1,48 @@
+{
+  "bundle_id": "floodwise-integration-bundle",
+  "version": "1.0",
+  "date": "2026-12-29",
+  "owner": "Farin Batrisyia (A24AI0030)",
+  "change_reason": "Topic 6 initial integration",
+  "model": {
+    "id": "Qwen/Qwen2.5-1.5B-Instruct",
+    "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "access_path": "local Transformers pipeline, Colab GPU",
+    "msdr_status": "PROVISIONAL",
+    "msdr": "docs/week5_model_selection_decision_record.md"
+  },
+  "promoted_config": {
+    "id": "v2_explicit",
+    "file": "config/integration_configs_v1.json"
+  },
+  "schema_and_controls": {
+    "schema": "floodwise-schema-v1",
+    "input_guardrail": "in-guard-v1",
+    "output_guardrail": "out-guard-v1",
+    "context_policy": "context-policy-v1"
+  },
+  "data": {
+    "gate": "HOLD",
+    "scope": "Synthetic flood-preparedness excerpts written by the student; no real data. Ref: docs/week4_data_quality_report.md",
+    "manifest": "data/week3_manifest.json",
+    "eval_set": "week5_private_eval.json v1.0"
+  },
+  "hashes": {
+    "service": "5fc7aac3b203c29770f5880af4db66516547a4f384c201a2af9bbb18024a1303",
+    "eval_set": "b32849752cb1eab1dafdc68d6cd3de2a91c680e7cdc8ce0571e102696e78fa76",
+    "configs": "7ee7d6d10176e5afae367aeec33c7fe50396d1b5a7930d921a7b3ade05b3500d",
+    "policy": "0703a609c137f5f019c57996b13da013e71e4f643abcd076f80d06cb5a27e9db",
+    "security_spec": "1f6cd7d6d99e9e082859f8c9b61868a4c31cefa9966a069affbc0f001480681d",
+    "controls": "461ed89e2733fbe21624a00405951e8cafeebf9f603a4dd23e41b87c87b8ff42"
+  },
+  "dependencies": {
+    "python": "3.13.18",
+    "transformers": "5.24.1",
+    "torch": "2.14.1+cu130"
+  },
+  "evidence": [
+    "evaluation/week6_prompt_context_comparison.csv",
+    "evaluation/week6_security_tests.csv",
+    "evaluation/week6_integration_results.csv"
+  ]
+}
