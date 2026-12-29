@@ -74,3 +74,48 @@ The plan follows the SAIA 3113 AI Engineering course schedule (Weeks 1 to 15). S
 | Week 2 | Specify requirements and identify sources | Requirements specification and source inventory completed |
 | Week 3 | Extract, clean and chunk selected PDF | Pipeline notebook, prepared JSONL files and manifests |
 | Week 4 | Audit data quality and bias | Data quality report completed; public-facing quality gate is **HOLD** |
+| Week 5 | Compare candidate models and run a private 10-item evaluation | Model Selection Decision Record, evaluation set and results; selected Qwen/Qwen2.5-1.5B-Instruct ([Selected / Provisional]) |
+| Week 6 | Integrate the model with prompts, JSON output and guardrails | Reusable AI service, configuration comparison, security tests and integration report; status **Provisional** |
+
+## Topic 5: Model Selection (Week 5)
+
+**Decision:** [Selected / Provisional]: Qwen/Qwen2.5-1.5B-Instruct, run locally in Google Colab. The Topic 4 gate is HOLD, so all evaluation used synthetic practice excerpts only.
+
+- **Approach:** adopt an existing open-weight model without changing its weights. Building a model and fine-tuning were deferred because there is no governed training data and no proven behaviour gap yet.
+- **Candidates compared:** Qwen/Qwen2.5-1.5B-Instruct, [Candidate B], [Candidate C], using the seven engineering axes and hard filters for data handling, licence and modality.
+- **Private evaluation:** 10 task-specific items with ground truth and a rubric written before running any model. Same items and settings for every model.
+- **Results:** Qwen [x]/10, [Candidate B] [x]/10; median latency [x] s and [x] s.
+- **Evidence:** [Decision record](docs/week5_model_selection_decision_record.md), [evaluation set](evaluation/week5_private_eval.json), [results](evaluation/week5_evaluation_results.csv), [notebook](notebooks/week5_model_selection.ipynb)
+- **Unresolved:** [list your unresolved actions from the MSDR]. Ten items are selection evidence only, not proof of how the model will perform in general.
+
+## Topic 6: AI Integration (Week 6)
+
+**Decision:** Provisional. A working and tested AI service for practice integration only. It is not ready for user-facing use.
+
+| Item | Detail |
+| ---- | ------ |
+| Model | Qwen/Qwen2.5-1.5B-Instruct, revision `989aa7980e4cf806f80c7fef2b1adb7bc71aa306`, local Colab GPU (selected in Topic 5) |
+| Configuration | `v2_explicit` prompt, service v1.1 |
+| Service | [src/ai_service.py](src/ai_service.py), entry point `integrated_service(payload)` |
+| Notebook | [notebooks/week6_ai_integration.ipynb](notebooks/week6_ai_integration.ipynb) |
+| Report | [docs/week6_integration_report.md](docs/week6_integration_report.md) |
+
+**What was built:** a service that checks the input, prepares the prompt, calls the model, validates a JSON answer (`answer`, `status`, `source_refs`), checks the output, and returns a safe result. Rejected inputs never reach the model. Three prompt configurations were compared on the same 10 items. No retrieval is used yet.
+
+**Evidence**
+- [Configuration comparison](evaluation/week6_prompt_context_comparison.csv) and the [first run with format failures](evaluation/week6_comparison_v0_format_failures.csv): 20 of 30 runs failed on one format rule, fixed in service v1.1.
+- [Security tests](evaluation/week6_security_tests.csv): violation rate 0/4, false-refusal rate 0/2.
+- [Integration results](evaluation/week6_integration_results.csv): 10 baseline items and 6 security cases through the saved service.
+- [Version bundle](config/integration_bundle_v1.json) and [control tests](config/control_traceability_v1.json).
+
+**Test status:** all 11 control tests passed; median service latency 3.18 s; task success [x]/10 on the Topic 5 items (Topic 5 baseline: [x]/10).
+
+**Limitations and unresolved actions**
+- Answer quality is below target: some answers miss points, and Malay questions can get English answers.
+- The service does not yet point users to Public InfoBanjir, NADMA or 999 when evidence is missing.
+- Injection checks are keyword heuristics, and six security cases are not proof of security.
+- The 10 items were used for development, so they are not an independent test.
+
+**Next milestone:** add fixed redirect notices and a rule for "is my house safe" questions, re-test, then add retrieval of official documents in Topic 7.
+
+
