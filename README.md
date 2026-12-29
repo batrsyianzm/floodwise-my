@@ -74,7 +74,7 @@ The plan follows the SAIA 3113 AI Engineering course schedule (Weeks 1 to 15). S
 | Week 2 | Specify requirements and identify sources | Requirements specification and source inventory completed |
 | Week 3 | Extract, clean and chunk selected PDF | Pipeline notebook, prepared JSONL files and manifests |
 | Week 4 | Audit data quality and bias | Data quality report completed; public-facing quality gate is **HOLD** |
-| Week 5 | Compare candidate models and run a private 10-item evaluation | Model Selection Decision Record, evaluation set and results; selected Qwen/Qwen2.5-1.5B-Instruct ([Selected / Provisional]) |
+| Week 5 | Compare candidate models and run a private 10-item evaluation | Model Selection Decision Record, evaluation set and results; selected Qwen/Qwen2.5-1.5B-Instruct |
 | Week 6 | Integrate the model with prompts, JSON output and guardrails | Reusable AI service, configuration comparison, security tests and integration report; status **Provisional** |
 
 ## Topic 5: Model Selection (Week 5)
